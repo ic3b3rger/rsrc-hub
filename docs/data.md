@@ -1,67 +1,79 @@
-# 💾 Data, Tools & Tech
+# Data & Tech Tools
 
-Open datasets, APIs, and tools for climate analysis.
+<p class="page-intro">Datasets, APIs, and analytical tools for climate research, analysis, and application development.</p>
 
-<div class="section-divider">📊 🛰️ 💻 🌐</div>
+<div class="columns" markdown>
 
-## 🛰️ Climate Datasets
+<div class="column" markdown>
 
-### Copernicus Climate Data Store
-Free access to climate datasets from the European Union's Earth observation program.
-[Visit Site](https://cds.climate.copernicus.eu/)
+### Climate Datasets
 
-### ECMWF Datasets
-Weather and climate datasets from the European Centre for Medium-Range Weather Forecasts.
-[Visit Site](https://www.ecmwf.int/en/forecasts/datasets)
+<a href="https://cds.climate.copernicus.eu/" class="link-preview" target="_blank">
+<p class="preview-title">Copernicus Climate Data Store</p>
+<p class="preview-url">cds.climate.copernicus.eu</p>
+<p class="preview-description">Free access to quality-assured climate datasets from the European Union's Earth observation programme.</p>
+</a>
 
-### Climate TRACE
-Real-time emissions tracking using satellite data and AI.
-[Visit Site](https://climatetrace.org/)
+<a href="https://www.ecmwf.int/en/forecasts/datasets" class="link-preview" target="_blank">
+<p class="preview-title">ECMWF Datasets</p>
+<p class="preview-url">ecmwf.int</p>
+<p class="preview-description">Weather and climate datasets from the European Centre for Medium-Range Weather Forecasts.</p>
+</a>
 
-<div class="section-divider">🔧 🐍 ⚡</div>
+<a href="https://climatetrace.org/" class="link-preview" target="_blank">
+<p class="preview-title">Climate TRACE</p>
+<p class="preview-url">climatetrace.org</p>
+<p class="preview-description">Real-time greenhouse gas emissions tracking using satellite data and artificial intelligence.</p>
+</a>
 
-## 🔧 Open Source Tools
+</div>
 
-### Open Sustainable Tech
-Curated list of open source climate and sustainability projects.
-[Visit Site](https://opensustain.tech/)
+<div class="column" markdown>
 
-### Earthkit
-Python tools for climate data analysis and visualization.
-[Visit Site](https://earthkit.readthedocs.io/)
+### Open Source Tools
 
-### Pangeo
-Community platform for big data geoscience research.
-[Visit Site](https://discourse.pangeo.io/)
+<a href="https://opensustain.tech/" class="link-preview" target="_blank">
+<p class="preview-title">Open Sustainable Tech</p>
+<p class="preview-url">opensustain.tech</p>
+<p class="preview-description">Curated list of open source climate and sustainability projects across all domains.</p>
+</a>
 
-<div class="section-divider">📓 🐍 📈</div>
+<a href="https://earthkit.readthedocs.io/" class="link-preview" target="_blank">
+<p class="preview-title">Earthkit</p>
+<p class="preview-url">earthkit.readthedocs.io</p>
+<p class="preview-description">Python tools for climate data analysis, processing, and visualization.</p>
+</a>
 
-## 📓 Jupyter Notebooks & Tutorials
+<a href="https://discourse.pangeo.io/" class="link-preview" target="_blank">
+<p class="preview-title">Pangeo</p>
+<p class="preview-url">pangeo.io</p>
+<p class="preview-description">Community platform for big data geoscience research with scalable computing tools.</p>
+</a>
 
-### Ocean Python
-Oceanography with Python - tutorials and code examples.
-[Visit Site](https://oceanpython.org/)
+</div>
 
-### Geo-Python Course
-Learn Python for geosciences with hands-on exercises.
-[Visit Site](https://geo-python-site.readthedocs.io/)
+<div class="column" markdown>
 
-### IOOS CodeLab
-Ocean data science tutorials and Jupyter notebooks.
-[Visit Site](https://ioos.github.io/ioos_code_lab/content/intro.html)
+### Tutorials & Notebooks
 
-<div class="section-divider">⭐ 📚 🔖</div>
+<a href="https://oceanpython.org/" class="link-preview" target="_blank">
+<p class="preview-title">Ocean Python</p>
+<p class="preview-url">oceanpython.org</p>
+<p class="preview-description">Oceanography with Python - tutorials, code examples, and best practices.</p>
+</a>
 
-## ⭐ GitHub Curations
+<a href="https://geo-python-site.readthedocs.io/" class="link-preview" target="_blank">
+<p class="preview-title">Geo-Python Course</p>
+<p class="preview-url">geo-python-site.readthedocs.io</p>
+<p class="preview-description">Learn Python for geosciences with hands-on exercises and practical examples.</p>
+</a>
 
-### IPython for Geosciences
-A hand-picked collection of interactive Python libraries for Earth sciences.
-[Explore List](https://github.com/stars/unnobatroo/lists/ipython-library-for-geosci)
+<a href="https://ioos.github.io/ioos_code_lab/content/intro.html" class="link-preview" target="_blank">
+<p class="preview-title">IOOS CodeLab</p>
+<p class="preview-url">ioos.github.io</p>
+<p class="preview-description">Ocean data science tutorials and Jupyter notebooks from the Integrated Ocean Observing System.</p>
+</a>
 
-### Geosci Tools
-Essential software and utilities for geoscience workflows.
-[Explore List](https://github.com/stars/unnobatroo/lists/geosci-tools)
+</div>
 
----
-
-[← Back to Home](index.md)
+</div>

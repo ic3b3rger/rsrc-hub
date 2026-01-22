@@ -1,78 +1,95 @@
-<div class="hero" markdown>
-
 # Climate Resource Hub
 
-Your community-driven map of climate science & solutions
-Explore · Learn · Act · Connect
+<p class="page-intro">A community-driven collection of climate science, data, tools, and career resources. Find everything you need to understand and address climate change.</p>
+
+<div class="columns" markdown>
+
+<div class="column" markdown>
+
+### Education & Learning
+
+Courses, tutorials, and educational materials to build your climate knowledge.
+
+<a href="education/" class="link-preview">
+<p class="preview-title">Browse Education Resources</p>
+<p class="preview-url">education/</p>
+<p class="preview-description">Online courses, university programs, and self-paced learning materials</p>
+</a>
 
 </div>
 
-<div class="section-divider">🌱 🌊 🌍 ☀️ 🌬️</div>
+<div class="column" markdown>
 
-## Explore Resources
+### Research & Science
 
-<div class="grid cards" markdown>
+Access cutting-edge climate research, reports, and scientific data.
 
--   🎓 **Education & Learning**
-
-    ---
-
-    Dive into climate science courses, training programs, and interactive learning resources.
-
-    [:octicons-arrow-right-24: Start Learning](education.md)
-
--   🔬 **Research & Science**
-
-    ---
-
-    Access cutting-edge research, scientific reports, and climate data from leading institutions.
-
-    [:octicons-arrow-right-24: Explore Research](research.md)
-
--   💾 **Data & Tech Tools**
-
-    ---
-
-    Discover open datasets, APIs, Python libraries, and analytical tools for climate work.
-
-    [:octicons-arrow-right-24: Browse Tools](data.md)
-
--   💼 **Careers & Jobs**
-
-    ---
-
-    Find opportunities in climate tech, sustainability, and environmental science careers.
-
-    [:octicons-arrow-right-24: Find Jobs](careers.md)
-
--   💰 **Finance & Investment**
-
-    ---
-
-    Explore climate funds, green financing, and investment resources for climate solutions.
-
-    [:octicons-arrow-right-24: Learn More](invest.md)
-
--   ❓ **About This Hub**
-
-    ---
-
-    Learn about our mission and how you can contribute to this community resource.
-
-    [:octicons-arrow-right-24: About Us](about.md)
+<a href="research/" class="link-preview">
+<p class="preview-title">Browse Research Resources</p>
+<p class="preview-url">research/</p>
+<p class="preview-description">IPCC reports, climate data, and research organizations</p>
+</a>
 
 </div>
 
-<div class="section-divider">⚡ 🌿 🔋 ♻️ 🌏</div>
+<div class="column" markdown>
 
-<div class="info-box" markdown>
-**Community Powered** — This hub is maintained by climate enthusiasts, scientists, and activists. Want to add a resource? Open a PR on GitHub!
+### Data & Tech Tools
+
+Datasets, APIs, and analytical tools for climate analysis.
+
+<a href="data/" class="link-preview">
+<p class="preview-title">Browse Data & Tools</p>
+<p class="preview-url">data/</p>
+<p class="preview-description">Climate APIs, visualization tools, and open datasets</p>
+</a>
+
 </div>
 
----
+</div>
 
-<div style="text-align: center; margin-top: 3rem; font-size: 1.3rem;" markdown>
+<div class="columns" markdown>
 
-[🌐 GitHub](https://github.com/ic3b3rger/rsrc-hub) · [📚 About](about.md) · [✨ Contribute](https://github.com/ic3b3rger/rsrc-hub/blob/main/README.md)
+<div class="column" markdown>
+
+### Careers & Jobs
+
+Find opportunities in the growing climate sector.
+
+<a href="careers/" class="link-preview">
+<p class="preview-title">Browse Career Resources</p>
+<p class="preview-url">careers/</p>
+<p class="preview-description">Job boards, networking, and professional development</p>
+</a>
+
+</div>
+
+<div class="column" markdown>
+
+### Finance & Investment
+
+Funding opportunities and climate finance resources.
+
+<a href="invest/" class="link-preview">
+<p class="preview-title">Browse Finance Resources</p>
+<p class="preview-url">invest/</p>
+<p class="preview-description">Grants, venture capital, and sustainable investing</p>
+</a>
+
+</div>
+
+<div class="column" markdown>
+
+### About This Hub
+
+Learn about our mission and how to contribute.
+
+<a href="about/" class="link-preview">
+<p class="preview-title">About the Hub</p>
+<p class="preview-url">about/</p>
+<p class="preview-description">Our mission, how to contribute, and technical details</p>
+</a>
+
+</div>
 
 </div>

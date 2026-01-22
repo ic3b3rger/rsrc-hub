@@ -1,209 +1,257 @@
-/* Import retro pixel fonts */
-@import url('https://fonts.googleapis.com/css2?family=VT323&family=Press+Start+2P&family=Roboto+Mono:wght@400;500&display=swap');
+/* Import Open Sans font */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Roboto+Mono:wght@400;500&display=swap');
 
 :root {
     --climate-green: #10b981;
     --climate-blue: #0ea5e9;
     --climate-earth: #78716c;
-    --climate-light: #ecfdf5;
-    --climate-dark: #064e3b;
-    --primary-color: #064e3b;
+    --climate-light: #f8fafc;
+    --climate-dark: #1e293b;
+    --primary-color: #1e293b;
     --secondary-color: #10b981;
     --accent-color: #0ea5e9;
-    --bg-color: #f0fdf4;
-    --border-color: #10b981;
-    --card-shadow: #047857;
+    --bg-color: #ffffff;
+    --border-color: #e2e8f0;
+    --card-shadow: rgba(0, 0, 0, 0.1);
+    --text-muted: #64748b;
 }
 
 [data-md-color-scheme="slate"] {
-    --climate-light: #022c22;
-    --climate-dark: #ecfdf5;
-    --primary-color: #ecfdf5;
-    --secondary-color: #6ee7b7;
-    --accent-color: #22d3ee;
-    --bg-color: #0f1419;
-    --border-color: #047857;
-    --card-shadow: #065f46;
+    --climate-light: #1e293b;
+    --climate-dark: #f8fafc;
+    --primary-color: #f1f5f9;
+    --secondary-color: #34d399;
+    --accent-color: #38bdf8;
+    --bg-color: #0f172a;
+    --border-color: #334155;
+    --card-shadow: rgba(0, 0, 0, 0.3);
+    --text-muted: #94a3b8;
 }
 
-/* Climate-themed pixel aesthetic */
+/* Clean background */
 body {
     background-color: var(--bg-color) !important;
-    background-image:
-        radial-gradient(circle at 20% 50%, rgba(16, 185, 129, 0.05) 0%, transparent 50%),
-        radial-gradient(circle at 80% 80%, rgba(14, 165, 233, 0.05) 0%, transparent 50%);
 }
 
+/* Base typography with Open Sans */
 .md-typeset {
-    font-size: 1.25rem;
-    line-height: 1.6;
+    font-size: 1rem;
+    line-height: 1.7;
     color: var(--primary-color);
-    font-family: 'VT323', monospace;
+    font-family: 'Open Sans', -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
-/* Pixelated typography */
+/* Clean typography */
 .md-typeset h1 {
-    font-size: 3rem;
-    font-weight: 400;
-    letter-spacing: 2px;
+    font-size: 2.5rem;
+    font-weight: 700;
     color: var(--primary-color);
-    border-bottom: 4px dashed var(--border-color);
+    border-bottom: 2px solid var(--secondary-color);
     padding-bottom: 0.5rem;
-    margin-bottom: 2rem;
-    margin-top: 2rem;
-    text-transform: uppercase;
-    text-shadow: 3px 3px 0px var(--secondary-color);
+    margin-bottom: 1.5rem;
+    margin-top: 1rem;
 }
 
 .md-typeset h2 {
-    font-size: 2.2rem;
-    font-weight: 400;
-    letter-spacing: 1.5px;
+    font-size: 1.75rem;
+    font-weight: 600;
     color: var(--primary-color);
-    border-bottom: 3px dashed var(--border-color);
+    border-bottom: 1px solid var(--border-color);
     padding-bottom: 0.5rem;
-    margin-top: 2.5rem;
-    margin-bottom: 1.5rem;
-    text-transform: uppercase;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
 }
 
 .md-typeset h3 {
-    font-size: 1.8rem;
-    font-weight: 400;
+    font-size: 1.25rem;
+    font-weight: 600;
     color: var(--secondary-color);
-    margin-top: 2rem;
-    margin-bottom: 1rem;
-    letter-spacing: 1px;
+    margin-top: 1.5rem;
+    margin-bottom: 0.75rem;
 }
 
 .md-typeset h4 {
-    font-size: 1.5rem;
-    font-weight: 400;
-    color: var(--climate-blue);
-    margin-top: 1.5rem;
-    letter-spacing: 0.5px;
-}
-
-/* Pixel-style links with climate colors */
-.md-typeset a {
-    color: var(--primary-color);
-    text-decoration: none;
-    border: 3px solid var(--border-color);
-    padding: 4px 12px;
-    background: var(--climate-light);
-    box-shadow: 5px 5px 0px var(--card-shadow);
-    display: inline-block;
-    margin: 4px 2px;
-    transition: all 0.15s;
     font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--climate-blue);
+    margin-top: 1rem;
 }
 
-.md-typeset a:hover {
-    background: var(--secondary-color);
-    color: var(--bg-color);
-    box-shadow: 3px 3px 0px var(--card-shadow);
-    transform: translate(2px, 2px);
+/* Clean link styling */
+.md-typeset a:not(.md-button):not(.md-nav__link):not(.md-header__button):not(.md-logo):not(.md-footer__link):not(.md-source) {
+    color: var(--secondary-color);
+    text-decoration: none;
+    border: none;
+    padding: 0;
+    background: none;
+    box-shadow: none;
+    display: inline;
+    margin: 0;
+    transition: color 0.2s;
+    font-weight: 500;
 }
 
-/* Climate-themed card styling */
-.md-typeset .grid {
-    grid-gap: 2rem;
-    margin: 3rem 0;
+.md-typeset a:not(.md-button):not(.md-nav__link):not(.md-header__button):not(.md-logo):not(.md-footer__link):not(.md-source):hover {
+    color: var(--accent-color);
+    text-decoration: underline;
+    transform: none;
+    background: none;
+    box-shadow: none;
 }
 
-.md-typeset .grid.cards>ol>li,
-.md-typeset .grid.cards>ul>li,
-.md-typeset .grid>.card {
-    border: 4px solid var(--border-color) !important;
-    box-shadow: 8px 8px 0px var(--card-shadow) !important;
-    background: var(--bg-color);
-    padding: 2rem !important;
-    transition: all 0.2s;
-    border-radius: 0;
-    position: relative;
+/* Three-column grid layout */
+.columns {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin: 2rem 0;
 }
 
-.md-typeset .grid.cards>ol>li:hover,
-.md-typeset .grid.cards>ul>li:hover,
-.md-typeset .grid>.card:hover {
-    box-shadow: 4px 4px 0px var(--card-shadow) !important;
-    transform: translate(4px, 4px);
+.column {
     background: var(--climate-light);
+    border-radius: 12px;
+    padding: 1.5rem;
+    border: 1px solid var(--border-color);
 }
 
-/* Content container */
+.column h3 {
+    margin-top: 0;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--secondary-color);
+    margin-bottom: 1rem;
+}
+
+/* Link preview cards */
+.link-preview {
+    display: block;
+    background: var(--bg-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    transition: all 0.2s ease;
+    text-decoration: none !important;
+}
+
+.link-preview:hover {
+    border-color: var(--secondary-color);
+    box-shadow: 0 4px 12px var(--card-shadow);
+    transform: translateY(-2px);
+}
+
+.link-preview .preview-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--primary-color);
+    margin: 0 0 0.5rem 0;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.link-preview .preview-url {
+    font-size: 0.75rem;
+    color: var(--secondary-color);
+    margin: 0 0 0.5rem 0;
+    word-break: break-all;
+}
+
+.link-preview .preview-description {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    margin: 0;
+    line-height: 1.5;
+}
+
+.link-preview .preview-favicon {
+    width: 16px;
+    height: 16px;
+    border-radius: 2px;
+}
+
+/* Content container - full width */
 .md-content {
-    max-width: 900px;
-    font-family: 'VT323', monospace;
+    max-width: 1400px;
+    font-family: 'Open Sans', -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
 .md-content__inner {
-    padding-top: 2rem;
+    padding-top: 1.5rem;
+    margin: 0 auto;
 }
 
-/* Retro pixel navigation */
+/* Hide left sidebar navigation */
+.md-sidebar--primary {
+    display: none !important;
+}
+
+/* Adjust main content when sidebar is hidden */
+.md-main__inner {
+    margin-left: 0 !important;
+}
+
+/* Clean header */
 .md-header {
-    background: linear-gradient(135deg, var(--climate-dark) 0%, var(--climate-green) 100%) !important;
-    border-bottom: 4px solid var(--primary-color);
-    box-shadow: 0 4px 0 var(--card-shadow);
-    color: var(--climate-light);
+    background: var(--climate-dark) !important;
+    border-bottom: none;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
 
 .md-header__title {
-    font-family: 'VT323', monospace;
-    font-size: 1.8rem;
-    font-weight: 400;
-    letter-spacing: 2px;
-    text-shadow: 2px 2px 0px rgba(0,0,0,0.3);
+    font-family: 'Open Sans', sans-serif;
+    font-size: 1.25rem;
+    font-weight: 600;
 }
 
 .md-tabs {
     background: var(--secondary-color) !important;
-    border-bottom: 3px solid var(--primary-color);
-    box-shadow: 0 3px 0 var(--card-shadow);
+    border-bottom: none;
+    box-shadow: none;
 }
 
 .md-tabs__link {
-    font-family: 'VT323', monospace;
-    font-size: 1.3rem;
-    text-transform: uppercase;
-    letter-spacing: 1px;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-transform: none;
 }
 
-/* Pixel-style buttons */
+/* Clean buttons */
 .md-button {
-    border: 3px solid var(--primary-color) !important;
-    box-shadow: 5px 5px 0px var(--card-shadow) !important;
-    font-family: 'VT323', monospace;
-    text-transform: uppercase;
-    background: var(--climate-light);
-    color: var(--primary-color);
-    font-size: 1.2rem;
-    letter-spacing: 1px;
-    border-radius: 0;
+    border: 2px solid var(--secondary-color) !important;
+    box-shadow: none !important;
+    font-family: 'Open Sans', sans-serif;
+    text-transform: none;
+    background: var(--secondary-color);
+    color: white;
+    font-size: 1rem;
+    font-weight: 500;
+    border-radius: 8px;
+    padding: 0.75rem 1.5rem;
 }
 
 .md-button:hover {
-    box-shadow: 3px 3px 0px var(--card-shadow) !important;
-    transform: translate(2px, 2px);
-    background: var(--secondary-color);
-    color: var(--bg-color);
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3) !important;
+    transform: translateY(-1px);
+    background: var(--climate-dark);
+    border-color: var(--climate-dark) !important;
 }
 
-/* Retro code blocks */
+/* Code blocks */
 .md-typeset code {
-    border: 2px solid var(--border-color);
+    border: 1px solid var(--border-color);
     background: var(--climate-light);
-    padding: 3px 8px;
+    padding: 2px 6px;
     font-family: 'Roboto Mono', monospace;
-    font-size: 1rem;
-    border-radius: 0;
+    font-size: 0.875rem;
+    border-radius: 4px;
 }
 
 .md-typeset pre {
-    border: 3px solid var(--border-color);
+    border: 1px solid var(--border-color);
     background: var(--climate-light);
-    box-shadow: 5px 5px 0px var(--card-shadow);
+    border-radius: 8px;
+    box-shadow: none;
 }
 
 /* Lists */
@@ -213,120 +261,48 @@ body {
 }
 
 .md-typeset li {
-    margin-bottom: 0.8rem;
+    margin-bottom: 0.5rem;
 }
 
-/* Climate-themed hero section */
+/* Hero section */
 .hero {
     text-align: center;
-    padding: 3rem 1rem;
-    margin-bottom: 3rem;
+    padding: 3rem 2rem;
+    margin-bottom: 2rem;
     background: linear-gradient(135deg, var(--climate-light) 0%, var(--bg-color) 100%);
-    border: 4px solid var(--border-color);
-    box-shadow: 10px 10px 0px var(--card-shadow);
-    position: relative;
-}
-
-.hero::before {
-    content: '\1F30D';
-    font-size: 4rem;
-    display: block;
-    margin-bottom: 1rem;
-    animation: float 3s ease-in-out infinite;
-}
-
-@keyframes float {
-    0%, 100% { transform: translateY(0px); }
-    50% { transform: translateY(-10px); }
+    border-radius: 16px;
+    border: 1px solid var(--border-color);
 }
 
 .hero h1 {
-    font-size: 3.5rem;
-    font-weight: 400;
+    font-size: 2.5rem;
+    font-weight: 700;
     margin-bottom: 1rem;
     border: none;
-    text-shadow: 4px 4px 0px var(--secondary-color);
     color: var(--primary-color);
 }
 
 .hero p {
-    font-size: 1.5rem;
-    color: var(--primary-color);
-    max-width: 700px;
-    margin: 0 auto 2rem;
-    line-height: 1.5;
+    font-size: 1.125rem;
+    color: var(--text-muted);
+    max-width: 600px;
+    margin: 0 auto 1.5rem;
+    line-height: 1.6;
 }
 
-/* Resource cards with climate theme */
-.resource-link {
-    display: block;
-    padding: 1.5rem;
-    border: 3px solid var(--border-color);
-    border-left: 8px solid var(--secondary-color);
-    background: var(--bg-color);
-    box-shadow: 6px 6px 0px var(--card-shadow);
-    margin-bottom: 1.5rem;
-    transition: all 0.2s;
-}
-
-.resource-link:hover {
-    box-shadow: 3px 3px 0px var(--card-shadow);
-    transform: translate(3px, 3px);
-    background: var(--climate-light);
-    border-left-color: var(--climate-blue);
-}
-
-.resource-link h3 {
-    margin: 0 0 0.8rem 0;
-    font-size: 1.8rem;
-    color: var(--secondary-color);
-    text-shadow: 2px 2px 0px rgba(0,0,0,0.1);
-}
-
-.resource-link p {
-    margin: 0;
-    font-size: 1.2rem;
-    color: var(--primary-color);
-    line-height: 1.5;
-}
-
-/* Category badges */
-.category-badge {
-    display: inline-block;
-    background: var(--secondary-color);
-    color: var(--bg-color);
-    padding: 4px 12px;
-    border: 2px solid var(--primary-color);
-    box-shadow: 3px 3px 0px var(--card-shadow);
-    font-size: 1rem;
-    margin: 4px;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-}
-
-/* Navigation sidebar */
-.md-sidebar {
-    width: 14rem;
-}
-
-.md-nav__title {
-    font-weight: 400;
-    font-size: 1.3rem;
-    font-family: 'VT323', monospace;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-}
-
-.md-nav__link {
-    font-size: 1.1rem;
-    font-family: 'VT323', monospace;
+/* Page intro */
+.page-intro {
+    font-size: 1.125rem;
+    color: var(--text-muted);
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--border-color);
 }
 
 /* Footer */
 .md-footer {
-    background: linear-gradient(135deg, var(--climate-dark) 0%, var(--climate-green) 100%);
-    border-top: 4px solid var(--primary-color);
-    color: var(--climate-light);
+    background: var(--climate-dark);
+    border-top: none;
 }
 
 .md-footer-meta {
@@ -335,114 +311,91 @@ body {
 
 /* Spacing adjustments */
 .md-typeset p {
-    margin-bottom: 1.5rem;
+    margin-bottom: 1rem;
 }
 
 .md-typeset hr {
     border: none;
-    border-top: 3px dashed var(--border-color);
-    margin: 3rem 0;
-}
-
-/* Climate-themed icons */
-.md-typeset .lg {
-    width: 3rem;
-    height: 3rem;
-    filter: drop-shadow(2px 2px 0px var(--card-shadow));
-}
-
-.md-typeset .middle {
-    vertical-align: middle;
-}
-
-/* Image styling */
-.md-typeset img {
-    border: 4px solid var(--border-color);
-    box-shadow: 8px 8px 0px var(--card-shadow);
-    max-width: 100%;
-    height: auto;
-}
-
-/* Climate badges for visual interest */
-.climate-badge {
-    display: inline-block;
-    padding: 8px 16px;
-    background: var(--climate-light);
-    border: 3px solid var(--border-color);
-    box-shadow: 4px 4px 0px var(--card-shadow);
-    margin: 5px;
-    font-size: 1.2rem;
-}
-
-.climate-badge::before {
-    margin-right: 8px;
-}
-
-/* Responsive */
-@media screen and (max-width: 76.1875em) {
-    .md-content {
-        max-width: 100%;
-    }
-
-    .hero h1 {
-        font-size: 2.5rem;
-    }
-
-    .hero::before {
-        font-size: 3rem;
-    }
-}
-
-/* Material icons with climate colors */
-.md-typeset .twemoji,
-.md-typeset svg {
-    color: var(--secondary-color);
-    fill: currentColor;
+    border-top: 1px solid var(--border-color);
+    margin: 2rem 0;
 }
 
 /* Search */
 .md-search__input {
-    border: 3px solid var(--border-color);
-    border-radius: 0;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
     background: var(--bg-color);
-    font-family: 'VT323', monospace;
-    font-size: 1.2rem;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 0.9rem;
 }
 
 .md-search__input:focus {
     border-color: var(--secondary-color);
 }
 
-/* Fun pixel animations */
-@keyframes pulse {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0.7; }
+/* Section headers in columns */
+.section-header {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
 }
 
-.pulse {
-    animation: pulse 2s ease-in-out infinite;
+.section-header h2 {
+    margin: 0;
+    border: none;
+    padding: 0;
 }
 
-/* Section dividers */
-.section-divider {
-    text-align: center;
-    font-size: 2rem;
-    margin: 3rem 0;
-    color: var(--secondary-color);
+/* Responsive design */
+@media screen and (max-width: 1200px) {
+    .columns {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 
-/* Info boxes */
-.info-box {
-    background: var(--climate-light);
-    border: 4px solid var(--border-color);
-    border-left: 8px solid var(--climate-blue);
-    padding: 1.5rem;
+@media screen and (max-width: 768px) {
+    .columns {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .md-content {
+        max-width: 100%;
+    }
+}
+
+/* Cards grid for homepage */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
     margin: 2rem 0;
-    box-shadow: 6px 6px 0px var(--card-shadow);
 }
 
-.info-box::before {
-    content: '\2139\FE0F';
-    font-size: 2rem;
-    margin-right: 1rem;
+.card {
+    background: var(--climate-light);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 1.5rem;
+    transition: all 0.2s ease;
+}
+
+.card:hover {
+    border-color: var(--secondary-color);
+    box-shadow: 0 4px 12px var(--card-shadow);
+    transform: translateY(-2px);
+}
+
+.card h3 {
+    margin-top: 0;
+    color: var(--primary-color);
+}
+
+.card p {
+    color: var(--text-muted);
+    margin-bottom: 0;
 }

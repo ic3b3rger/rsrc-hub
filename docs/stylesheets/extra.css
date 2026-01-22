@@ -78,7 +78,7 @@ body {
 }
 
 /* Clean link styling */
-.md-typeset a:not(.md-button):not(.md-nav__link):not(.md-header__button):not(.md-logo):not(.md-footer__link):not(.md-source) {
+.md-typeset a:not(.md-button):not(.md-nav__link):not(.md-header__button):not(.md-logo):not(.md-footer__link):not(.md-source):not(.link-preview) {
     color: var(--secondary-color);
     text-decoration: none;
     border: none;
@@ -91,7 +91,7 @@ body {
     font-weight: 500;
 }
 
-.md-typeset a:not(.md-button):not(.md-nav__link):not(.md-header__button):not(.md-logo):not(.md-footer__link):not(.md-source):hover {
+.md-typeset a:not(.md-button):not(.md-nav__link):not(.md-header__button):not(.md-logo):not(.md-footer__link):not(.md-source):not(.link-preview):hover {
     color: var(--accent-color);
     text-decoration: underline;
     transform: none;
@@ -99,19 +99,20 @@ body {
     box-shadow: none;
 }
 
-/* Three-column grid layout */
+/* Three-column grid layout - wider columns with more spacing */
 .columns {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 2rem;
+    gap: 2.5rem;
     margin: 2rem 0;
 }
 
 .column {
     background: var(--climate-light);
     border-radius: 12px;
-    padding: 1.5rem;
+    padding: 1.75rem;
     border: 1px solid var(--border-color);
+    min-width: 0;
 }
 
 .column h3 {
@@ -171,18 +172,31 @@ body {
 
 /* Content container - full width */
 .md-content {
-    max-width: 1400px;
+    max-width: 1600px;
     font-family: 'Open Sans', -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
 .md-content__inner {
     padding-top: 1.5rem;
     margin: 0 auto;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
 }
 
 /* Hide left sidebar navigation */
 .md-sidebar--primary {
     display: none !important;
+}
+
+/* Reduce right sidebar (TOC) width */
+.md-sidebar--secondary {
+    width: 10rem;
+}
+
+@media screen and (min-width: 76.25em) {
+    .md-sidebar--secondary {
+        width: 10rem;
+    }
 }
 
 /* Adjust main content when sidebar is hidden */
@@ -347,24 +361,104 @@ body {
     padding: 0;
 }
 
-/* Responsive design */
+/* Responsive design - Tablet */
 @media screen and (max-width: 1200px) {
     .columns {
         grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+
+    .md-sidebar--secondary {
+        width: 9rem;
     }
 }
 
+/* Responsive design - Mobile */
 @media screen and (max-width: 768px) {
     .columns {
         grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .column {
+        padding: 1.25rem;
     }
 
     .hero h1 {
-        font-size: 2rem;
+        font-size: 1.75rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .hero {
+        padding: 2rem 1rem;
+    }
+
+    .md-typeset h1 {
+        font-size: 1.75rem;
+    }
+
+    .md-typeset h2 {
+        font-size: 1.35rem;
+    }
+
+    .md-typeset h3 {
+        font-size: 1.1rem;
     }
 
     .md-content {
         max-width: 100%;
+    }
+
+    .md-content__inner {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .page-intro {
+        font-size: 1rem;
+    }
+
+    .link-preview {
+        padding: 0.875rem;
+    }
+
+    .link-preview .preview-title {
+        font-size: 0.95rem;
+    }
+
+    .link-preview .preview-description {
+        font-size: 0.8rem;
+    }
+
+    /* Hide right sidebar on mobile */
+    .md-sidebar--secondary {
+        display: none !important;
+    }
+}
+
+/* Small mobile screens */
+@media screen and (max-width: 480px) {
+    .hero h1 {
+        font-size: 1.5rem;
+    }
+
+    .md-typeset h1 {
+        font-size: 1.5rem;
+    }
+
+    .md-typeset h2 {
+        font-size: 1.25rem;
+    }
+
+    .column {
+        padding: 1rem;
+    }
+
+    .link-preview {
+        padding: 0.75rem;
     }
 }
 
@@ -398,4 +492,18 @@ body {
 .card p {
     color: var(--text-muted);
     margin-bottom: 0;
+}
+
+/* TOC styling - make it more compact */
+.md-nav--secondary .md-nav__title {
+    font-size: 0.7rem;
+}
+
+.md-nav--secondary .md-nav__link {
+    font-size: 0.7rem;
+    padding: 0.3rem 0.6rem;
+}
+
+.md-nav--secondary .md-nav__item {
+    padding: 0;
 }

@@ -1,4 +1,4 @@
-site_name: 🌍 Climate Resource Hub
+site_name: Climate Resource Hub
 site_description: A community-driven map of climate science & solutions
 site_author: Climate Community
 
@@ -18,17 +18,16 @@ theme:
         icon: material/weather-sunny
         name: Switch to light mode
   font:
-    text: VT323
+    text: Open Sans
     code: Roboto Mono
   features:
     - navigation.instant
     - navigation.tracking
     - navigation.tabs
-    - navigation.sections
+    - navigation.tabs.sticky
     - navigation.top
     - toc.follow
     - content.code.copy
-    - navigation.indexes
 
 extra_css:
   - stylesheets/extra.css
